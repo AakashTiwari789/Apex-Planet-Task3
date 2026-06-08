@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Planet Task 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div>
+            <span>A</span>
+            <div>
+                <h1>Apex Intern</h1>
+                <p>HTML, CSS, and JavaScript practice</p>
+            </div>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+            <a href="#carousel">Carousel</a>
+            <a href="#api">API</a>
+        </nav>
+    </header>
+
+    <!-- <h2>Carousel</h2> -->
+    <section href="#carousel" class="carousel-section">
+        <button id="prevBtn" aria-label="Previous Slide">
+            <icon class="ri-arrow-left-s-line"></icon>
+        </button>
+        <div id="carousel-container">
+            <img id="carousel-image" />
+        </div>
+        <button id="nextBtn" aria-label="Next Slide">
+            <icon class="ri-arrow-right-s-line"></icon>
+        </button>
+    </section>
+
+    <section id="api" class="api-section">
+        <h2>API</h2>
+        <p id="set-up"></p>
+        <p id="punchline"></p>
+        <button id="fetchBtn">Get New Joke</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
